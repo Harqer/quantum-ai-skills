@@ -4,7 +4,15 @@
     "reference": "plugins/quantum-operations/skills/quantum-operations/references/workflows/semantic-gate-reduction/references/examples/permutation-aware-lowering.md",
     "primary_source": "https://qiskit.qotlabs.org/docs/api/qiskit/qiskit.transpiler.passes.ElidePermutations",
     "verification": "exhaustive arithmetic and permutation identities",
-    "runtime": "python"
+    "runtime": "python",
+    "additional_examples": [
+      {
+        "reference": "plugins/quantum-operations/skills/quantum-operations/references/workflows/semantic-gate-reduction/references/examples/reversible-linear-recurrence.md",
+        "primary_source": "https://arxiv.org/abs/2610.22367",
+        "verification": "all 2x2 and 3x3 fixed binary matrix powers (0–7), arbitrary XOR target, full recurrence and cost regression",
+        "runtime": "stdlib"
+      }
+    ]
   },
   {
     "workflow": "reversible-arithmetic",
