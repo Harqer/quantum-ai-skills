@@ -27,6 +27,11 @@ Each routed workflow has a direct example/code path, a primary upstream referenc
 | `ir-interoperability` | [example](skills/quantum-operations/references/workflows/ir-interoperability/references/implementation.md) | [primary source](https://openqasm.com/versions/3.1/) | round-trip endianness, mapping and dynamic-control semantics |
 | `fire-opal-adjunct` | [example](skills/quantum-operations/references/workflows/fire-opal-adjunct/references/examples/01-execute.md) | [primary source](https://docs.q-ctrl.com/fire-opal) | credentialed validation then vendor-supported execution |
 
+## Additional verified sub-techniques
+
+- Fixed binary linear recurrence chain composition: [exact CNOT oracle and exhaustive tests](skills/quantum-operations/references/workflows/semantic-gate-reduction/references/examples/reversible-linear-recurrence.md); source context: [Gu et al., 2026](https://arxiv.org/abs/2610.22367). This independent example is not a reproduction of their DQI benchmarks.
+- [Incremental research ledger](RESEARCH_LEDGER.md): dated literature, mathematical foundations, evidence status, costs, constraints, and deferred candidates.
+
 ## Evidence semantics
 
 - **Source-backed** means the algorithm/API has a primary published or maintained reference.
