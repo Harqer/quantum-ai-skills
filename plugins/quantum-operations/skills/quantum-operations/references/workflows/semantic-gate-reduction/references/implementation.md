@@ -171,6 +171,12 @@ t = ROTR(x,a) XOR ROTR(x,b) XOR ROTR(x,c)
 
 lower directly into dependencies over mapped views when legal. Lowering each permutation to SWAPs first can hide simplifications and create avoidable routing work.
 
+## 7. Compose fixed linear recurrences before lowering
+
+For a fixed phase-free binary linear recurrence, identify its GF(2) matrices in circuit order. Compose the entire chain (use repeated squaring for repeated identical matrices), project to required live output rows, and compare a direct CNOT XOR oracle with the rolling or history-preserving alternatives. For the out-of-place map |x>|y> → |x>|y XOR A^N x>, the input is retained, the target is arbitrary, and each nonzero matrix entry emits a CNOT to its distinct target wire. The map is reversible even when A is singular; an in-place overwrite instead requires invertibility and reversible synthesis.
+
+Apply only if coefficients and schedule are fixed, the region is phase-free, intermediate values are not required elsewhere, and distinct output registers and logical wire order are preserved. For nonlinear or data-dependent recurrences prove inverse transitions and retain irrecoverable branch information; for phase-bearing or measurement-based regions verify the actual channel. Direct CNOT synthesis is a candidate, not necessarily optimal: compare the full logical gate/depth/width cost, routing, and downstream FT schedule. See [exact recurrence example](examples/reversible-linear-recurrence.md) for executable exhaustive and linear-generator tests, including singular matrices and arbitrary XOR targets.
+
 ## Verification
 
 For each rewrite:
