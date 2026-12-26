@@ -96,7 +96,15 @@
     "reference": "plugins/quantum-operations/skills/quantum-operations/references/workflows/qec-simulation-decoding/references/implementation.md",
     "primary_source": "https://pymatching.readthedocs.io/en/stable/api.html",
     "verification": "Stim detector model and decode-batch comparison",
-    "runtime": "stim"
+    "runtime": "stim",
+    "additional_examples": [
+      {
+        "reference": "plugins/quantum-operations/skills/quantum-operations/references/workflows/qec-simulation-decoding/references/examples/correlated-repetition-oracle.md",
+        "primary_source": "https://arxiv.org/abs/quant-ph/9705052",
+        "verification": "exact matched-marginal joint noise, all 16 syndrome recovery maps, 2601 rational model points and code-capacity failure regression",
+        "runtime": "stdlib"
+      }
+    ]
   },
   {
     "workflow": "real-time-qec-decoding",
