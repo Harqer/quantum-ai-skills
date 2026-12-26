@@ -1,6 +1,6 @@
 {
   "name": "quantum-operations",
-  "version": "0.10.1",
+  "version": "0.10.2",
   "description": "Hardware-agnostic FTQC engineering with exact optimization, QEC architectures, proven qudits, and Q-CTRL Fire Opal QPU execution optimization.",
   "author": {
     "name": "Cristian Del Toro"
