@@ -149,6 +149,10 @@ recompute:
 
 Choose between storage and recomputation from the joint width, cycle, routing, factory, and error-budget cost.
 
+## Recover or eliminate recurrent history
+
+For a bijective fixed transition, compare retaining all intermediates with a rolling reversible state and inverse cleanup. Validate the predecessor map and every required live intermediate. Before choosing either, check for algebraic composition that directly computes declared outputs; the [phase-free fixed binary recurrence oracle](../../semantic-gate-reduction/references/examples/reversible-linear-recurrence.md) demonstrates exactly when all history can be eliminated. Do not erase noninjective or data-dependent history without an explicit reconstruction proof; retain necessary decisions. Count complete forward, output and inverse costs and peak logical allocation, then evaluate routing and fault-tolerant scheduling.
+
 ## Tests
 
 - clean ancilla returns to |0>;

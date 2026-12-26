@@ -92,6 +92,10 @@ Specialize an input value as a constant only when the target workload explicitly
 - [examples/temporary-logical-and.md](examples/temporary-logical-and.md): 4-T temporary AND and measurement-assisted erase.
 - [../../semantic-gate-reduction/references/examples/permutation-aware-lowering.md](../../semantic-gate-reduction/references/examples/permutation-aware-lowering.md): preserving numeric significance across a virtual permutation.
 
+## Recurrence structure and reversible history recovery
+
+For repeated arithmetic steps, first prove whether the predecessor can be recovered from the successor and known parameters. Store the information that cannot be reconstructed (including necessary branch decisions); keep the full clean-output and phase contract. For fixed phase-free binary linear recurrences with separate XOR targets, compare composing the entire chain against rolling registers or history storage using the [validated exact example](../../semantic-gate-reduction/references/examples/reversible-linear-recurrence.md). For variable coefficients, noninjective updates, exceptional inputs, or nonlinear finite-field arithmetic, prove the actual inverse and required scratch independently. Distribution-specific scratch truncation is an approximation, not an exact allocation rule.
+
 ## Whole-workload rule
 
 Select the adder from the joint logical-width, depth, ancilla, factory, runtime, logical-failure, and routing/materialization cost. Preserve multiple Pareto candidates when these objectives trade off.

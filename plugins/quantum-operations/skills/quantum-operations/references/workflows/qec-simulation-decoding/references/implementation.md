@@ -127,6 +127,10 @@ Before decoding:
 - use Stim error explanation tooling for suspicious detector mechanisms;
 - verify expected determined-measurement count where applicable.
 
+## Matched-marginal correlation sanity check
+
+For plausible correlated faults, compare noise distributions at matched single-qubit marginals while reporting the joint event model, event weights, decoder assumptions, and residual logical classes. A matched-marginal independent benchmark is not automatically conservative. Use the [exact repetition-code reference](examples/correlated-repetition-oracle.md) to distinguish model-matched from mismatched decoding; it enumerates all error masks and recovery rules with exact probabilities under ideal one-round X-only code-capacity noise. Do not transfer its logical rates or zero-failure result to real circuits. For circuit-level studies use the actual correlated mechanisms, preserve their conditional/exclusive semantics, and qualify any DEM decomposition separately.
+
 ## 8. qLDPC decoding branch
 
 For a qLDPC candidate, obtain `Hx`, `Hz`, the exact syndrome circuit, and the physical noise model from `qldpc-architecture`.
