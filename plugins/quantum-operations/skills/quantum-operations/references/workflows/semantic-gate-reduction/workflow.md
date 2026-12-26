@@ -11,6 +11,8 @@ Keep semantic permutation cost separate from hardware routing cost. Before physi
 
 Propagate proven constants before reversible synthesis, normalize XOR/parity expressions, and keep named semantic regions intact long enough to expose cancellation, fusion, common subexpressions, and shared nonlinear work. A named region is not automatically an execution boundary: do not insert measurement, classical checkpoint/reload, forced canonicalization, or circuit restart unless the algorithm or selected fault-tolerant protocol explicitly requires it. Evaluate sharing and recomputation through the downstream FTQC objective rather than gate count alone.
 
+Before lowering a fixed linear recurrence chain, compose its binary matrices, project the required live outputs, and compare direct CNOT synthesis with rolling/history variants. Load `references/examples/reversible-linear-recurrence.md` for the exact contract and runnable validation. For nonlinear transitions, preserve data-dependent decisions until their inverse is proven.
+
 After each rewrite, verify the exact logical map, register ordering/significance, required phase relation, live outputs, ancilla final states, and any final output permutation before carrying the candidate into downstream FTQC costing.
 
 ## Implementation gate
