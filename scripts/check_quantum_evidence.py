@@ -20,22 +20,23 @@ def main():
     assert set(names) == actual, (sorted(set(names) - actual), sorted(actual - set(names)))
     executed = 0
     for row in entries:
-        path = ROOT / row["reference"]
-        assert path.is_file(), f"missing reference: {path}"
-        assert row["primary_source"].startswith("https://"), row["workflow"]
-        assert len(row["verification"]) > 10, row["workflow"]
-        examples = PATTERN.findall(path.read_text())
-        assert examples, f"missing code example for {row['workflow']}"
-        python_blocks = [code for lang, code in examples if lang.lower() == "python"]
-        for code in python_blocks:
-            ast.parse(code, filename=str(path))
-        if row["runtime"] == "stdlib":
-            assert python_blocks, row["workflow"]
-            # Self-contained source: execute, not merely parse.
-            result = subprocess.run([sys.executable, "-c", python_blocks[0]],
-                                    check=False, capture_output=True, text=True, timeout=15)
-            assert result.returncode == 0, (row["workflow"], result.stdout, result.stderr)
-            executed += 1
+        for example in (row, *row.get("additional_examples", [])):
+            path = ROOT / example["reference"]
+            assert path.is_file(), f"missing reference: {path}"
+            assert example["primary_source"].startswith("https://"), row["workflow"]
+            assert len(example["verification"]) > 10, row["workflow"]
+            examples = PATTERN.findall(path.read_text())
+            assert examples, f"missing code example for {row['workflow']}"
+            python_blocks = [code for lang, code in examples if lang.lower() == "python"]
+            for code in python_blocks:
+                ast.parse(code, filename=str(path))
+            if example["runtime"] == "stdlib":
+                assert python_blocks, row["workflow"]
+                # Self-contained source: execute, not merely parse.
+                result = subprocess.run([sys.executable, "-c", python_blocks[0]],
+                                        check=False, capture_output=True, text=True, timeout=15)
+                assert result.returncode == 0, (row["workflow"], result.stdout, result.stderr)
+                executed += 1
     print(f"{len(entries)} workflows have source + code references; "
           f"{executed} stdlib examples executed; external dependencies require separate execution.")
 
