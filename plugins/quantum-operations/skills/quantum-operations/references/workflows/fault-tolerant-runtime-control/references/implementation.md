@@ -109,6 +109,10 @@ z[0] ^= z[1]  => z = [1, 1]
 
 A subsequent raw Z measurement on qubit 0 must be flipped because x[0] = 1.
 
+## Aggregate fixed Clifford-chain byproducts
+
+For a fixed-X one-bit teleportation path, propagate (x,z) -> (s XOR z,x) per hop, or reduce the outcomes into alternating parities, retaining the ideal H^L and original logical measurement order. See [exact branch proof and resource comparison](../../transversal-teleportation/references/examples/fixed-clifford-teleportation-chain.md). Defer materialized corrections only where the following operations respect the tracked frame; never aggregate across an unresolved adaptive consumer, unsupported non-Clifford boundary, or missing syndrome/decoder dependency. Keep measurements and control/decoder records even if the final frame has only two bits.
+
 ## Clifford-frame boundary
 
 A Pauli frame is closed under Clifford gates.
