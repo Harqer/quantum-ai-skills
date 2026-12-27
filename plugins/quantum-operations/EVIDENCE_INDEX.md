@@ -31,6 +31,7 @@ Each routed workflow has a direct example/code path, a primary upstream referenc
 
 - Fixed binary linear recurrence chain composition: [exact CNOT oracle and exhaustive tests](skills/quantum-operations/references/workflows/semantic-gate-reduction/references/examples/reversible-linear-recurrence.md); source context: [Gu et al., 2026](https://arxiv.org/abs/2610.22367). This independent example is not a reproduction of their DQI benchmarks.
 - Matched-marginal QEC noise and recovery selection: [exact repetition-code oracle](skills/quantum-operations/references/workflows/qec-simulation-decoding/references/examples/correlated-repetition-oracle.md); [stabilizer source](https://arxiv.org/abs/quant-ph/9705052); code-capacity only, not a hardware claim.
+- Fixed-X logical teleportation path: [exact branch matrices and parity-frame aggregation](skills/quantum-operations/references/workflows/transversal-teleportation/references/examples/fixed-clifford-teleportation-chain.md); [Clifford measurement parallelism](https://arxiv.org/abs/quant-ph/0108118); functional ideal logical map only.
 - [Incremental research ledger](RESEARCH_LEDGER.md): dated literature, mathematical foundations, evidence status, costs, constraints, and deferred candidates.
 
 ## Evidence semantics
