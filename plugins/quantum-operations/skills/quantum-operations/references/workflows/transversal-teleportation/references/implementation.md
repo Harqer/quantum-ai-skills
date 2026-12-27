@@ -58,6 +58,10 @@ Maintain a block-local error/entropy budget derived from the selected physical m
 
 For transversal CNOT, model X_control -> X_control X_target and Z_target -> Z_control Z_target. Decoder windows must span the detector events needed to infer these correlations. Claims of O(1)-style QEC cadence require the specific decoder/protocol and matching code/noise regime.
 
+## Fixed-X chain batching
+
+When an isolated region is a path of fresh |+> destinations, adjacent logical CZs and fixed logical X measurements with no intermediate adaptive consumer, aggregate measurement byproducts into two parity bits and compare a pre-entangled parallel path against rolling teleportation. Load [the exact branch-matrix reference](examples/fixed-clifford-teleportation-chain.md). The final ideal map is H^L up to the known Pauli frame; verify every branch including its probability and coherent reference. Keep all necessary syndrome/decoder records. Code-specific CZ, preparation, logical X measurement, movement, decoding, release and fault-distance requirements remain separate gates. Compare both width and actual schedule; equal logical entangler counts do not establish runtime savings.
+
 ## Frame tracking
 
 Keep decoded Pauli byproducts in software while subsequent operations remain inside the supported frame group. At non-Clifford boundaries, materialize the correction, extend to a Clifford frame, or consume it through an explicit teleportation/injection protocol.
