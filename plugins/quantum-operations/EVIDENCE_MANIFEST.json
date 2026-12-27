@@ -68,7 +68,15 @@
     "reference": "plugins/quantum-operations/skills/quantum-operations/references/workflows/transversal-teleportation/references/examples/evidence-backed.md",
     "primary_source": "https://qiskit.qotlabs.org/learning/courses/foundations-of-quantum-error-correction/fault-tolerant-quantum-computing/controlling-error-propagation",
     "verification": "Steane CSS stabilizer and logical-CNOT conjugation",
-    "runtime": "stdlib"
+    "runtime": "stdlib",
+    "additional_examples": [
+      {
+        "reference": "plugins/quantum-operations/skills/quantum-operations/references/workflows/transversal-teleportation/references/examples/fixed-clifford-teleportation-chain.md",
+        "primary_source": "https://arxiv.org/abs/quant-ph/0108118",
+        "verification": "510 exact branch matrices and probabilities, 8190 parity recurrence cases and 65536 correction-count outcomes; ideal width/dependency-depth tradeoff",
+        "runtime": "stdlib"
+      }
+    ]
   },
   {
     "workflow": "qldpc-architecture",
