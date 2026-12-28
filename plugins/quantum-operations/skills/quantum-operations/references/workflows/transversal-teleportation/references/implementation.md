@@ -34,6 +34,8 @@ A physical transversal layer is legal only when all are known: the selected code
 
 Record physical_layer -> logical_map and verify it from stabilizers/logical operators or an authoritative code construction.
 
+For supported diagonal T/S/Z, CS/CZ and CCZ products on a plus-sign CSS code, validate the exact encoded phase using the [mod-eight finite-difference certificate](../../fault-tolerant-verification/references/examples/css-diagonal-phase-certificate.md). Include spectator logical coordinates and distinguish a restricted-sector map from full-code protection. This does not prove fault tolerance or that the operation is native to hardware.
+
 ## Teleportation boundary
 
 ~~~text
