@@ -161,7 +161,15 @@
     "reference": "plugins/quantum-operations/skills/quantum-operations/references/workflows/fault-tolerant-verification/references/implementation.md",
     "primary_source": "https://mqt.readthedocs.io/projects/qcec/en/stable/",
     "verification": "MQT exact equivalence and detector consistency",
-    "runtime": "mqt"
+    "runtime": "mqt",
+    "additional_examples": [
+      {
+        "reference": "plugins/quantum-operations/skills/quantum-operations/references/workflows/fault-tolerant-verification/references/examples/css-diagonal-phase-certificate.md",
+        "primary_source": "https://arxiv.org/abs/1910.09333",
+        "verification": "mod-eight sparse phase coefficients; 196608 exhaustive finite code case comparisons, 4438 randomized exact polynomial points; full code basis and asymmetric distances",
+        "runtime": "stdlib"
+      }
+    ]
   },
   {
     "workflow": "ir-interoperability",
