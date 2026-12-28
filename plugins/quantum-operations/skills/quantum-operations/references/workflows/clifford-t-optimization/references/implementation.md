@@ -90,6 +90,10 @@ under a triangle-inequality-style bound.
 
 State the composition theorem or tool explicitly and derive every synthesis precision from the declared error budget.
 
+## Encoded diagonal implementations
+
+When a selected code exposes a direct diagonal logical T/CS/CCZ candidate, prove its full code-space action before changing the factory consumption trace. For the supported CSS polynomial subset, use the [exact phase certificate](../../fault-tolerant-verification/references/examples/css-diagonal-phase-certificate.md). Count physical gate decompositions, QEC/switching, routing, and any remaining state injection separately from logical non-Clifford counts. A bounded-depth ideal logical map is not proof of lower total overhead.
+
 ## Factory-aware scheduling
 
 Convert each non-Clifford operation into the magic-state interface actually selected by magic-state-factories:
