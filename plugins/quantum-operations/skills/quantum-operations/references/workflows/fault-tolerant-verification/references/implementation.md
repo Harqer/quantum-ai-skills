@@ -67,6 +67,10 @@ After the candidate circuit:
 - borrowed qubit/reference joint state must be restored;
 - data result must be correct.
 
+## Exact diagonal logical-map certificate for CSS codes
+
+For a plus-sign CSS code with a complete independent X-stabilizer/logical-X basis, and a physical product of level-three diagonal T/S/Z, CS/CZ or CCZ phases, use the [mod-eight degree-three finite-difference certificate](examples/css-diagonal-phase-certificate.md). Substitute the binary generator coordinates into the physical phase polynomial and test only empty, singleton, pair and triple coordinate sets; all higher coefficients vanish by the graded divisibility condition. Compare against the requested logical phase, including spectators. Require every nonconstant difference coefficient to be zero. This proves the ideal logical map on the declared CSS subspace; it is not a fault-distance certificate. Reject unsupported angles, basis changes, signed/affine or subsystem contracts until separately modeled. For a controlled version of a verified gate, account for any otherwise irrelevant global phase. Independently test the actual syndrome circuit and fault model.
+
 ## 5. Detector/observable verification
 
 For Stim/QEC circuits:
