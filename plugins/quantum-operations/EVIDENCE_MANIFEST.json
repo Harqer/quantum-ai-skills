@@ -9,7 +9,7 @@
       {
         "reference": "plugins/quantum-operations/skills/quantum-operations/references/workflows/semantic-gate-reduction/references/examples/reversible-linear-recurrence.md",
         "primary_source": "https://arxiv.org/abs/2610.22367",
-        "verification": "all 2x2 and 3x3 fixed binary matrix powers (0–7), arbitrary XOR target, full recurrence and cost regression",
+        "verification": "all 2x2 and 3x3 fixed binary matrix powers (0\u20137), arbitrary XOR target, full recurrence and cost regression",
         "runtime": "stdlib"
       }
     ]
@@ -119,7 +119,15 @@
     "reference": "plugins/quantum-operations/skills/quantum-operations/references/workflows/real-time-qec-decoding/references/examples/evidence-backed.md",
     "primary_source": "https://github.com/quantumlib/Stim",
     "verification": "batch equality, per-shot tail latency and queue delay",
-    "runtime": "stim"
+    "runtime": "stim",
+    "additional_examples": [
+      {
+        "reference": "plugins/quantum-operations/skills/quantum-operations/references/workflows/real-time-qec-decoding/references/examples/fixed-branch-fault-composition.md",
+        "primary_source": "https://arxiv.org/html/2612.40740v1",
+        "verification": "Exact GF(2) suffix transfer compared with chronological replay, exhaustive Pauli frame/fault-pair checks, physical statevector readouts and adaptive counterexample",
+        "runtime": "stdlib"
+      }
+    ]
   },
   {
     "workflow": "fault-tolerant-runtime-control",
