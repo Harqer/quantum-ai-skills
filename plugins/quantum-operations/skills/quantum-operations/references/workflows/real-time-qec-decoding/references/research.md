@@ -26,6 +26,12 @@ These references are examples and design evidence, not universal architecture pr
   - Shows the opposite timing regime: superconducting-style microsecond/MHz requirements can motivate FPGA/ASIC implementations.
   - Evaluate decoder hardware against the syndrome-cycle timing and workload scale of each modality.
 
+- Venere et al., **Real-Time Dynamic Decoding for Fast Transversal Architectures** (2026-12-24), [arXiv:2612.40740v1](https://arxiv.org/html/2612.40740v1), Sec. 3.1 and 4.2.
+  - Catalog differential updates remove and add full merged DEM mechanisms under a proved canonical boundary contract; relative detector labels and old mechanisms crossing the boundary must be updated.
+  - At step 500 for the distance-nine rotation circuit, the authors measured full regeneration 32.3 s, incremental analyzer 29.8 ms, catalog glue 13.1 ms. This compares model-update work, not decoder reaction time or QPU runtime.
+  - Their TRAQ FPGA neural decoder is a distinct implementation; larger-distance scalability used untrained weights and does not establish decoder accuracy. Do not assume either architecture applies to arbitrary adaptive circuits.
+  - [Independent fixed-branch reference](examples/fixed-branch-fault-composition.md) validates linear Pauli signatures and suffix composition, not the paper's dynamic compiler or measured speedups.
+
 ## qLDPC decoder evidence
 
 - Roffe et al., **Decoding Across the Quantum LDPC Code Landscape**, arXiv:2005.07016.
