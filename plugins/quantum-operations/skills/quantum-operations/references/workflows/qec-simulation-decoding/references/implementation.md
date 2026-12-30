@@ -183,3 +183,7 @@ For online execution, pass the measured latency distribution, detector rate, cod
 Sources:
 - PyMatching current example: https://pymatching.readthedocs.io/
 - Stim: https://github.com/quantumlib/Stim
+
+## Logical ambiguity and confidence validation
+
+For a fixed validated detector/observable matrix pair, use the [logical-ambiguity certificate](../../real-time-qec-decoding/references/examples/logical-ambiguity-certificate.md) to audit syndrome consistency and whether distinct feasible faults induce different monitored logical outcomes. A projected local nullspace flag is not a calibrated probability. Compare the actual postselection policy to an unfiltered baseline on matched shots, report acceptance, conditional and unconditional accepted-failure rates and uncertainty, and include retries and early-rejection costs; do not silently discard failed shots. With a fixed retained subset of independent fault events, the reference supplies a conservative conditional omitted-mass bound if the retained syndrome mass is known or bounded below. Use full probability support or a different method for exclusive/correlated events. No permission to abort a general in-computation state is implied.
