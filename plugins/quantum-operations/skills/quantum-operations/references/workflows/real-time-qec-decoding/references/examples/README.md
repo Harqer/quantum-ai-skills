@@ -8,6 +8,8 @@ These examples turn the research notes into implementation-oriented references. 
 
 4. [Fixed-branch Pauli fault-signature composition](fixed-branch-fault-composition.md) — exact boundary-frame and measurement-mask composition, correlated-event handling, and full chronological fault replay.
 
+5. [Logical-ambiguity certificate](logical-ambiguity-certificate.md) — compact incremental joint-image basis, exact support tests, and conservative conditional omitted-mass bound for independent faults.
+
 ## Scope rule
 
 Use these examples to understand the mechanics, and carry each architecture-specific assumption into another QEC stack only when its stated prerequisites are satisfied.
