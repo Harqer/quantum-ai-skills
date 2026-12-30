@@ -126,6 +126,12 @@
         "primary_source": "https://arxiv.org/html/2612.40740v1",
         "verification": "Exact GF(2) suffix transfer compared with chronological replay, exhaustive Pauli frame/fault-pair checks, physical statevector readouts and adaptive counterexample",
         "runtime": "stdlib"
+      },
+      {
+        "reference": "plugins/quantum-operations/skills/quantum-operations/references/workflows/real-time-qec-decoding/references/examples/logical-ambiguity-certificate.md",
+        "primary_source": "https://arxiv.org/html/2612.43791v1",
+        "verification": "Exact affine logical image vs exhaustive fault subsets, conditional omitted-mass bounds vs exact rational independent distribution, prefix basis equivalence and XOR counts",
+        "runtime": "stdlib"
       }
     ]
   },
