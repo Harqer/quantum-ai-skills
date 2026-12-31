@@ -40,7 +40,15 @@
     "reference": "plugins/quantum-operations/skills/quantum-operations/references/workflows/clifford-t-optimization/references/examples/evidence-backed.md",
     "primary_source": "https://quantum.cloud.ibm.com/docs/en/api/qiskit/qiskit.circuit.library.CCXGate",
     "verification": "exact unitary equivalence and T-count",
-    "runtime": "qiskit"
+    "runtime": "qiskit",
+    "additional_examples": [
+      {
+        "reference": "plugins/quantum-operations/skills/quantum-operations/references/workflows/clifford-t-optimization/references/examples/shared-phase-gradient.md",
+        "primary_source": "https://arxiv.org/html/2612.47183v1",
+        "verification": "Exact clean-scratch permutations, controlled dyadic phase/restoration, coherent amplitude and paired logical resource checks",
+        "runtime": "stdlib"
+      }
+    ]
   },
   {
     "workflow": "pyzx-optimization",
