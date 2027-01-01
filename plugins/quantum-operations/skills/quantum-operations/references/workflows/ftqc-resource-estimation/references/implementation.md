@@ -96,6 +96,10 @@ QubitCount estimates peak qubits by recursively examining decompositions.
 
 Current Qualtran documentation states that its qubit-count cost assumes sequential execution of sub-bloqs and does not fully tetris/interleave lifetimes. Treat it as an estimator, not a substitute for ancilla-lifetime or ftqc-runtime-scheduling.
 
+## Double-factorized Hamiltonian cost inputs
+
+For chemistry qubitization/QPE, distinguish outer factor rank, retained inner ranks, total LCU normalization, coefficient/rotation precision and per-walk PREPARE/SELECT cost. Use the [factor-gauge example and residual certificate](../../semantic-gate-reduction/references/examples/factor-gauge-and-gram-certificate.md) to compare alternative representations at the same reconstruction/energy budget. Where the chosen estimator accepts externally computed factor statistics, pass the statistics for each candidate rather than allowing an implicit re-factorization. Charge initial factorization/truncation and synthesis errors separately from phase-estimation resolution and success probability; account for overlap/repetitions, QROM width/depth trade-offs and the physical schedule. A lower normalization or classical preprocessing cost alone does not establish lower total gates or physical runtime.
+
 ## Reconcile logical and physical estimates
 
 Maintain one canonical resource record:
