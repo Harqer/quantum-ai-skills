@@ -11,6 +11,12 @@
         "primary_source": "https://arxiv.org/abs/2610.22367",
         "verification": "all 2x2 and 3x3 fixed binary matrix powers (0\u20137), arbitrary XOR target, full recurrence and cost regression",
         "runtime": "stdlib"
+      },
+      {
+        "reference": "plugins/quantum-operations/skills/quantum-operations/references/workflows/semantic-gate-reduction/references/examples/factor-gauge-and-gram-certificate.md",
+        "primary_source": "https://arxiv.org/html/2612.48234v1",
+        "verification": "Exact signed factor residual vs dense oracle, known Gram eigenpairs and lifted factors, occupation energies, noncommuting squares, normalization and scalar-product cost regression",
+        "runtime": "stdlib"
       }
     ]
   },
