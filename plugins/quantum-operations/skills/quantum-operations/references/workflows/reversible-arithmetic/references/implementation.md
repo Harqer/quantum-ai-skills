@@ -90,6 +90,7 @@ Specialize an input value as a constant only when the target workload explicitly
 
 - [examples/cuccaro-adder.md](examples/cuccaro-adder.md): exact MAJ/UMA ripple construction.
 - [examples/temporary-logical-and.md](examples/temporary-logical-and.md): 4-T temporary AND and measurement-assisted erase.
+- [../../fault-tolerant-verification/references/examples/deferred-phase-debt-certificate.md](../../fault-tolerant-verification/references/examples/deferred-phase-debt-certificate.md): prove and aggregate delayed sign corrections across an exact basis-permutation arithmetic region; account for actual phase-bearing forward gadgets and timing separately.
 - [../../semantic-gate-reduction/references/examples/permutation-aware-lowering.md](../../semantic-gate-reduction/references/examples/permutation-aware-lowering.md): preserving numeric significance across a virtual permutation.
 
 ## Recurrence structure and reversible history recovery
