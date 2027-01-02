@@ -6,6 +6,10 @@ These examples turn the research notes into implementation-oriented references. 
 2. [Walking Cat sliding window](walking-cat-sliding-window.md) — the exact six-SEC, `(w,c)=(3,1)` construction from the Walking Cat architecture, including window matrices, duplicate-column merging, commit semantics, and detector updates.
 3. [IonQ BeamSearchDecoder code path](beam-search-code-path.md) — how the published implementation converts a Stim DEM into a sparse check matrix and priors and then drives the beam-search decoder.
 
+4. [Fixed-branch Pauli fault-signature composition](fixed-branch-fault-composition.md) — exact boundary-frame and measurement-mask composition, correlated-event handling, and full chronological fault replay.
+
+5. [Logical-ambiguity certificate](logical-ambiguity-certificate.md) — compact incremental joint-image basis, exact support tests, and conservative conditional omitted-mass bound for independent faults.
+
 ## Scope rule
 
 Use these examples to understand the mechanics, and carry each architecture-specific assumption into another QEC stack only when its stated prerequisites are satisfied.

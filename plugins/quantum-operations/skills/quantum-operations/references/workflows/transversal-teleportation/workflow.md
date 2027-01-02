@@ -41,7 +41,7 @@ A candidate is transversal only when the selected code has a documented physical
 2. Detect code automorphisms/permutations that realize required logical Clifford maps without entangling gates.
 3. Group compatible operations into transversal layers.
 4. Place logical-teleportation boundaries where they simultaneously perform useful logic, bound physical-error propagation, and release old blocks for reset/reuse.
-5. Track Pauli/Clifford byproducts in software when the protocol permits.
+5. Track Pauli/Clifford byproducts in software when the protocol permits. For a fixed-X logical teleportation path, compare batching and parity-frame aggregation using `references/examples/fixed-clifford-teleportation-chain.md`. Preserve adaptive dependencies and full fault-tolerant protocol costs.
 6. Build correlated-decoding windows across transversal layers when the chosen decoder supports this.
 7. Schedule fresh encoded blocks, measurement, reset/re-cooling, and reuse explicitly.
 8. Preserve the Pareto frontier over physical width, QEC cycles, decoder load, movement, non-Clifford resources, and runtime.

@@ -13,7 +13,7 @@ Select the smallest workflow set that covers the request, then load each selecte
 
 | Need | Workflow |
 | --- | --- |
-| Algebraic simplification, virtual permutations, constant propagation, cross-boundary fusion | `semantic-gate-reduction` |
+| Algebraic simplification, fixed linear recurrence composition, virtual permutations, constant propagation, cross-boundary fusion | `semantic-gate-reduction` |
 | Exact adders, compressors, modular arithmetic, carry-save forms | `reversible-arithmetic` |
 | XOR/AND structure, shared nonlinear products, multiplicative complexity | `boolean-fusion` |
 | Peak logical width, temporary lifetime, compute-use-uncompute, pebbling | `ancilla-lifetime` |

@@ -90,7 +90,12 @@ Specialize an input value as a constant only when the target workload explicitly
 
 - [examples/cuccaro-adder.md](examples/cuccaro-adder.md): exact MAJ/UMA ripple construction.
 - [examples/temporary-logical-and.md](examples/temporary-logical-and.md): 4-T temporary AND and measurement-assisted erase.
+- [../../fault-tolerant-verification/references/examples/deferred-phase-debt-certificate.md](../../fault-tolerant-verification/references/examples/deferred-phase-debt-certificate.md): prove and aggregate delayed sign corrections across an exact basis-permutation arithmetic region; account for actual phase-bearing forward gadgets and timing separately.
 - [../../semantic-gate-reduction/references/examples/permutation-aware-lowering.md](../../semantic-gate-reduction/references/examples/permutation-aware-lowering.md): preserving numeric significance across a virtual permutation.
+
+## Recurrence structure and reversible history recovery
+
+For repeated arithmetic steps, first prove whether the predecessor can be recovered from the successor and known parameters. Store the information that cannot be reconstructed (including necessary branch decisions); keep the full clean-output and phase contract. For fixed phase-free binary linear recurrences with separate XOR targets, compare composing the entire chain against rolling registers or history storage using the [validated exact example](../../semantic-gate-reduction/references/examples/reversible-linear-recurrence.md). For variable coefficients, noninjective updates, exceptional inputs, or nonlinear finite-field arithmetic, prove the actual inverse and required scratch independently. Distribution-specific scratch truncation is an approximation, not an exact allocation rule.
 
 ## Whole-workload rule
 

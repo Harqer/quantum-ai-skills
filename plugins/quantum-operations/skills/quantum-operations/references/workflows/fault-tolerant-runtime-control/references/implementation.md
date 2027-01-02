@@ -109,6 +109,10 @@ z[0] ^= z[1]  => z = [1, 1]
 
 A subsequent raw Z measurement on qubit 0 must be flipped because x[0] = 1.
 
+## Aggregate fixed Clifford-chain byproducts
+
+For a fixed-X one-bit teleportation path, propagate (x,z) -> (s XOR z,x) per hop, or reduce the outcomes into alternating parities, retaining the ideal H^L and original logical measurement order. See [exact branch proof and resource comparison](../../transversal-teleportation/references/examples/fixed-clifford-teleportation-chain.md). Defer materialized corrections only where the following operations respect the tracked frame; never aggregate across an unresolved adaptive consumer, unsupported non-Clifford boundary, or missing syndrome/decoder dependency. Keep measurements and control/decoder records even if the final frame has only two bits.
+
 ## Clifford-frame boundary
 
 A Pauli frame is closed under Clifford gates.
@@ -131,6 +135,10 @@ The controller must:
 - derive the required Clifford byproduct;
 - apply or track it;
 - only then mark the measured ancilla resettable/reusable.
+
+### Aggregate deferred phase debts
+
+When the arithmetic region contains only supported exact basis permutations, X-basis measure/reset and outcome-linear phase corrections, use the [validated phase-debt example](../../fault-tolerant-verification/references/examples/deferred-phase-debt-certificate.md) to combine corrections on their later wire-value predicates. This extends beyond a Pauli frame and does not authorize crossing arbitrary non-Clifford or Hadamard boundaries. Mark measured scratch reusable only after the reset and a valid tracked debt contract; retain versioned decoded records and discharge or correctly propagate every debt before an incompatible consumer. Compare eager correction, already-frame-tracked execution and aggregate correction sites under actual control/parity latency, routing and QEC schedules.
 
 ## Feed-forward deadline
 

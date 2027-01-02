@@ -70,6 +70,10 @@ routing/communication model
 7. Compile the workload logical operations and estimate runtime/physical footprint.
 8. Keep the Pareto frontier rather than selecting by threshold or encoding rate alone.
 
+## Noise-model robustness before distance selection
+
+When correlations are physically plausible, run the matched-marginal and matched/mismatched decoder comparison in [qec-simulation-decoding](../../qec-simulation-decoding/references/implementation.md#matched-marginal-correlation-sanity-check). Select parameters only against the hardware-supported joint noise model or a stated uncertainty set with its logical-failure bound. Marginal single-qubit probabilities alone need not bound correlated logical failure.
+
 ## Distance selection from measured data
 
 Select distance from measured/simulated logical-error data or from an explicitly sourced scaling law whose regime matches the target.

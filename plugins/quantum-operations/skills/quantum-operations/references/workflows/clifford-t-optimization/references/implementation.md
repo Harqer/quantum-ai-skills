@@ -90,6 +90,14 @@ under a triangle-inequality-style bound.
 
 State the composition theorem or tool explicitly and derive every synthesis precision from the declared error budget.
 
+## Shared phase-gradient rotations
+
+For serial signed dyadic Pauli rotations, consider one maximum-width Fourier eigenstate rather than a resident catalyst per precision. Use the [exact shifted-add reference](examples/shared-phase-gradient.md) to check the active register suffix, control-relative phase (including the otherwise global constant), and restoration of the catalyst and scratch. Translate the source angle to the actual rotation convention before synthesis. Compare peak logical width, serial and parallel depth, preparation/refresh, full non-Clifford costs and error budget against both independent synthesis and just-in-time catalyst preparation. Scratch reuse and catalyst reuse are separate resource decisions; never infer reduced T count or physical error from width reduction alone.
+
+## Encoded diagonal implementations
+
+When a selected code exposes a direct diagonal logical T/CS/CCZ candidate, prove its full code-space action before changing the factory consumption trace. For the supported CSS polynomial subset, use the [exact phase certificate](../../fault-tolerant-verification/references/examples/css-diagonal-phase-certificate.md). Count physical gate decompositions, QEC/switching, routing, and any remaining state injection separately from logical non-Clifford counts. A bounded-depth ideal logical map is not proof of lower total overhead.
+
 ## Factory-aware scheduling
 
 Convert each non-Clifford operation into the magic-state interface actually selected by magic-state-factories:

@@ -34,6 +34,8 @@ A physical transversal layer is legal only when all are known: the selected code
 
 Record physical_layer -> logical_map and verify it from stabilizers/logical operators or an authoritative code construction.
 
+For supported diagonal T/S/Z, CS/CZ and CCZ products on a plus-sign CSS code, validate the exact encoded phase using the [mod-eight finite-difference certificate](../../fault-tolerant-verification/references/examples/css-diagonal-phase-certificate.md). Include spectator logical coordinates and distinguish a restricted-sector map from full-code protection. This does not prove fault tolerance or that the operation is native to hardware.
+
 ## Teleportation boundary
 
 ~~~text
@@ -57,6 +59,10 @@ Maintain a block-local error/entropy budget derived from the selected physical m
 ## Correlated decoding window
 
 For transversal CNOT, model X_control -> X_control X_target and Z_target -> Z_control Z_target. Decoder windows must span the detector events needed to infer these correlations. Claims of O(1)-style QEC cadence require the specific decoder/protocol and matching code/noise regime.
+
+## Fixed-X chain batching
+
+When an isolated region is a path of fresh |+> destinations, adjacent logical CZs and fixed logical X measurements with no intermediate adaptive consumer, aggregate measurement byproducts into two parity bits and compare a pre-entangled parallel path against rolling teleportation. Load [the exact branch-matrix reference](examples/fixed-clifford-teleportation-chain.md). The final ideal map is H^L up to the known Pauli frame; verify every branch including its probability and coherent reference. Keep all necessary syndrome/decoder records. Code-specific CZ, preparation, logical X measurement, movement, decoding, release and fault-distance requirements remain separate gates. Compare both width and actual schedule; equal logical entangler counts do not establish runtime savings.
 
 ## Frame tracking
 

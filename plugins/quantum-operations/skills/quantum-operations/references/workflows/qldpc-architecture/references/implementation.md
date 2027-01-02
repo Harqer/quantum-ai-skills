@@ -253,6 +253,10 @@ inter-block routing
 
 Use proven code automorphisms or transversal gates where available for the selected code. Use dynamic syndrome circuits, code switching, generalized surgery, teleportation, or heterogeneous qLDPC/surface-code interfaces where they form the executable protocol. Universal computation additionally records non-Clifford state production/injection and routes its factory cost into `magic-state-factories`.
 
+### Addressable diagonal gate candidates
+
+Before claiming a transversal or constant-depth logical T/CS/CCZ, require the exact finite code basis, physical gate list, induced logical phase and action on every other logical/gauge sector. For supported binary diagonal products apply the [finite-difference CSS logical-map certificate](../../fault-tolerant-verification/references/examples/css-diagonal-phase-certificate.md); it catches leakage phases and wrong addressed spectators without exhaustive codeword enumeration. For [projective qLDPC (Dec 24, 2026)](https://arxiv.org/html/2612.41411v1), preserve the fixed-|0> unaddressed-sector restriction of Sec. V, and distinguish Theorem 8's full-code distance from the restricted-sector result. Theorem 8 is asymptotic with impractical constants; diagonal gates alone are not universal, and the compatible non-diagonal gate mechanism is open. Do not remove factory demand without finite gate, protection, switching, routing and resource evidence.
+
 ## 9. Fair surface-code comparison
 
 Compare candidates at the same:

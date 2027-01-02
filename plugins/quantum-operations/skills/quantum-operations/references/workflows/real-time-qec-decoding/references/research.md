@@ -26,6 +26,17 @@ These references are examples and design evidence, not universal architecture pr
   - Shows the opposite timing regime: superconducting-style microsecond/MHz requirements can motivate FPGA/ASIC implementations.
   - Evaluate decoder hardware against the syndrome-cycle timing and workload scale of each modality.
 
+- Venere et al., **Real-Time Dynamic Decoding for Fast Transversal Architectures** (2026-12-24), [arXiv:2612.40740v1](https://arxiv.org/html/2612.40740v1), Sec. 3.1 and 4.2.
+  - Catalog differential updates remove and add full merged DEM mechanisms under a proved canonical boundary contract; relative detector labels and old mechanisms crossing the boundary must be updated.
+  - At step 500 for the distance-nine rotation circuit, the authors measured full regeneration 32.3 s, incremental analyzer 29.8 ms, catalog glue 13.1 ms. This compares model-update work, not decoder reaction time or QPU runtime.
+  - Their TRAQ FPGA neural decoder is a distinct implementation; larger-distance scalability used untrained weights and does not establish decoder accuracy. Do not assume either architecture applies to arbitrary adaptive circuits.
+  - [Independent fixed-branch reference](examples/fixed-branch-fault-composition.md) validates linear Pauli signatures and suffix composition, not the paper's dynamic compiler or measured speedups.
+
+- Xu, Cai and Fan, **Online Logical-Ambiguity Estimation and Postselection for Fault-Tolerant Quantum Computing** (2026-12-27), [arXiv:2612.43791v1](https://arxiv.org/html/2612.43791v1), Sec. 3.1–3.4, 5.1–5.2; [author code](https://github.com/Jubo-Xu/PGE/tree/main/algorithms).
+  - PGE grows syndrome-guided local fault sets, reuses incremental RREF, and checks logical action of nullspace basis vectors; a global fixed-DEM kernel alone is syndrome-independent.
+  - Authors report a 39.3x accepted-shot logical-error reduction with 15.0% rejection for distance-three color-code memory at p=0.001 and overgrowth eta=5; simulated accuracy and FPGA timing are separate from hardware QEC.
+  - Inspect the published DEM conversion, cluster and gap code and reproduce its selected fault space before comparing flags; do not treat an estimated prior gap or absence of a flag as calibrated posterior probability. The [independent compact certificate](examples/logical-ambiguity-certificate.md) retains only projected logical ambiguity, includes conservative omitted-mass bounds, and does not reproduce PGE's clustering or weighted gaps.
+
 ## qLDPC decoder evidence
 
 - Roffe et al., **Decoding Across the Quantum LDPC Code Landscape**, arXiv:2005.07016.

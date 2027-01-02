@@ -4,7 +4,21 @@
     "reference": "plugins/quantum-operations/skills/quantum-operations/references/workflows/semantic-gate-reduction/references/examples/permutation-aware-lowering.md",
     "primary_source": "https://qiskit.qotlabs.org/docs/api/qiskit/qiskit.transpiler.passes.ElidePermutations",
     "verification": "exhaustive arithmetic and permutation identities",
-    "runtime": "python"
+    "runtime": "python",
+    "additional_examples": [
+      {
+        "reference": "plugins/quantum-operations/skills/quantum-operations/references/workflows/semantic-gate-reduction/references/examples/reversible-linear-recurrence.md",
+        "primary_source": "https://arxiv.org/abs/2610.22367",
+        "verification": "all 2x2 and 3x3 fixed binary matrix powers (0\u20137), arbitrary XOR target, full recurrence and cost regression",
+        "runtime": "stdlib"
+      },
+      {
+        "reference": "plugins/quantum-operations/skills/quantum-operations/references/workflows/semantic-gate-reduction/references/examples/factor-gauge-and-gram-certificate.md",
+        "primary_source": "https://arxiv.org/html/2612.48234v1",
+        "verification": "Exact signed factor residual vs dense oracle, known Gram eigenpairs and lifted factors, occupation energies, noncommuting squares, normalization and scalar-product cost regression",
+        "runtime": "stdlib"
+      }
+    ]
   },
   {
     "workflow": "reversible-arithmetic",
@@ -32,7 +46,15 @@
     "reference": "plugins/quantum-operations/skills/quantum-operations/references/workflows/clifford-t-optimization/references/examples/evidence-backed.md",
     "primary_source": "https://quantum.cloud.ibm.com/docs/en/api/qiskit/qiskit.circuit.library.CCXGate",
     "verification": "exact unitary equivalence and T-count",
-    "runtime": "qiskit"
+    "runtime": "qiskit",
+    "additional_examples": [
+      {
+        "reference": "plugins/quantum-operations/skills/quantum-operations/references/workflows/clifford-t-optimization/references/examples/shared-phase-gradient.md",
+        "primary_source": "https://arxiv.org/html/2612.47183v1",
+        "verification": "Exact clean-scratch permutations, controlled dyadic phase/restoration, coherent amplitude and paired logical resource checks",
+        "runtime": "stdlib"
+      }
+    ]
   },
   {
     "workflow": "pyzx-optimization",
@@ -60,7 +82,15 @@
     "reference": "plugins/quantum-operations/skills/quantum-operations/references/workflows/transversal-teleportation/references/examples/evidence-backed.md",
     "primary_source": "https://qiskit.qotlabs.org/learning/courses/foundations-of-quantum-error-correction/fault-tolerant-quantum-computing/controlling-error-propagation",
     "verification": "Steane CSS stabilizer and logical-CNOT conjugation",
-    "runtime": "stdlib"
+    "runtime": "stdlib",
+    "additional_examples": [
+      {
+        "reference": "plugins/quantum-operations/skills/quantum-operations/references/workflows/transversal-teleportation/references/examples/fixed-clifford-teleportation-chain.md",
+        "primary_source": "https://arxiv.org/abs/quant-ph/0108118",
+        "verification": "510 exact branch matrices and probabilities, 8190 parity recurrence cases and 65536 correction-count outcomes; ideal width/dependency-depth tradeoff",
+        "runtime": "stdlib"
+      }
+    ]
   },
   {
     "workflow": "qldpc-architecture",
@@ -88,14 +118,36 @@
     "reference": "plugins/quantum-operations/skills/quantum-operations/references/workflows/qec-simulation-decoding/references/implementation.md",
     "primary_source": "https://pymatching.readthedocs.io/en/stable/api.html",
     "verification": "Stim detector model and decode-batch comparison",
-    "runtime": "stim"
+    "runtime": "stim",
+    "additional_examples": [
+      {
+        "reference": "plugins/quantum-operations/skills/quantum-operations/references/workflows/qec-simulation-decoding/references/examples/correlated-repetition-oracle.md",
+        "primary_source": "https://arxiv.org/abs/quant-ph/9705052",
+        "verification": "exact matched-marginal joint noise, all 16 syndrome recovery maps, 2601 rational model points and code-capacity failure regression",
+        "runtime": "stdlib"
+      }
+    ]
   },
   {
     "workflow": "real-time-qec-decoding",
     "reference": "plugins/quantum-operations/skills/quantum-operations/references/workflows/real-time-qec-decoding/references/examples/evidence-backed.md",
     "primary_source": "https://github.com/quantumlib/Stim",
     "verification": "batch equality, per-shot tail latency and queue delay",
-    "runtime": "stim"
+    "runtime": "stim",
+    "additional_examples": [
+      {
+        "reference": "plugins/quantum-operations/skills/quantum-operations/references/workflows/real-time-qec-decoding/references/examples/fixed-branch-fault-composition.md",
+        "primary_source": "https://arxiv.org/html/2612.40740v1",
+        "verification": "Exact GF(2) suffix transfer compared with chronological replay, exhaustive Pauli frame/fault-pair checks, physical statevector readouts and adaptive counterexample",
+        "runtime": "stdlib"
+      },
+      {
+        "reference": "plugins/quantum-operations/skills/quantum-operations/references/workflows/real-time-qec-decoding/references/examples/logical-ambiguity-certificate.md",
+        "primary_source": "https://arxiv.org/html/2612.43791v1",
+        "verification": "Exact affine logical image vs exhaustive fault subsets, conditional omitted-mass bounds vs exact rational independent distribution, prefix basis equivalence and XOR counts",
+        "runtime": "stdlib"
+      }
+    ]
   },
   {
     "workflow": "fault-tolerant-runtime-control",
@@ -137,7 +189,21 @@
     "reference": "plugins/quantum-operations/skills/quantum-operations/references/workflows/fault-tolerant-verification/references/implementation.md",
     "primary_source": "https://mqt.readthedocs.io/projects/qcec/en/stable/",
     "verification": "MQT exact equivalence and detector consistency",
-    "runtime": "mqt"
+    "runtime": "mqt",
+    "additional_examples": [
+      {
+        "reference": "plugins/quantum-operations/skills/quantum-operations/references/workflows/fault-tolerant-verification/references/examples/css-diagonal-phase-certificate.md",
+        "primary_source": "https://arxiv.org/abs/1910.09333",
+        "verification": "mod-eight sparse phase coefficients; 196608 exhaustive finite code case comparisons, 4438 randomized exact polynomial points; full code basis and asymmetric distances",
+        "runtime": "stdlib"
+      },
+      {
+        "reference": "plugins/quantum-operations/skills/quantum-operations/references/workflows/fault-tolerant-verification/references/examples/deferred-phase-debt-certificate.md",
+        "primary_source": "https://arxiv.org/html/2612.49592v1",
+        "verification": "Exact packed sign coefficient proof; scalar branch and coherent Kraus oracles; output/record/scratch checks; negative tests and correction site/verification work comparisons",
+        "runtime": "stdlib"
+      }
+    ]
   },
   {
     "workflow": "ir-interoperability",
