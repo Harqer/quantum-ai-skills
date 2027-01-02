@@ -47,6 +47,10 @@ QCEC 3.10.0 tightened dynamic-circuit preprocessing assumptions. When transform_
 
 For dynamic circuits with measurement, reset, or feed-forward, verify the classical branches and measurement maps with a checker mode that supports those semantics, and use unitary equivalence only for the unitary subregions.
 
+### Fixed-path deferred measurement corrections
+
+For exact basis-permutation regions containing X-basis measurement/reset and outcome-linear Z/CZ corrections, use the [packed phase-debt certificate](examples/deferred-phase-debt-certificate.md). Version each record and audit the measured value at measurement time versus each correction predicate on its actual later wire state. A zero coefficient mask for every admitted input, the specified injective output map and clean scratch certify all ideal measurement branches and their probability distribution in the restricted model. No outcome enumeration is required for the linear signs; input proof coverage remains mandatory. Reject unsupported gates, adaptive permutations, postselection and nonzero unresolved debt. Do not infer fault-tolerance from this instrument proof.
+
 ## 4. Ancilla contract testing
 
 ### Clean ancilla
