@@ -136,6 +136,10 @@ The controller must:
 - apply or track it;
 - only then mark the measured ancilla resettable/reusable.
 
+### Aggregate deferred phase debts
+
+When the arithmetic region contains only supported exact basis permutations, X-basis measure/reset and outcome-linear phase corrections, use the [validated phase-debt example](../../fault-tolerant-verification/references/examples/deferred-phase-debt-certificate.md) to combine corrections on their later wire-value predicates. This extends beyond a Pauli frame and does not authorize crossing arbitrary non-Clifford or Hadamard boundaries. Mark measured scratch reusable only after the reset and a valid tracked debt contract; retain versioned decoded records and discharge or correctly propagate every debt before an incompatible consumer. Compare eager correction, already-frame-tracked execution and aggregate correction sites under actual control/parity latency, routing and QEC schedules.
+
 ## Feed-forward deadline
 
 For every measurement-dependent event record:
