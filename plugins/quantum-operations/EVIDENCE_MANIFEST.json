@@ -196,6 +196,12 @@
         "primary_source": "https://arxiv.org/abs/1910.09333",
         "verification": "mod-eight sparse phase coefficients; 196608 exhaustive finite code case comparisons, 4438 randomized exact polynomial points; full code basis and asymmetric distances",
         "runtime": "stdlib"
+      },
+      {
+        "reference": "plugins/quantum-operations/skills/quantum-operations/references/workflows/fault-tolerant-verification/references/examples/deferred-phase-debt-certificate.md",
+        "primary_source": "https://arxiv.org/html/2612.49592v1",
+        "verification": "Exact packed sign coefficient proof; scalar branch and coherent Kraus oracles; output/record/scratch checks; negative tests and correction site/verification work comparisons",
+        "runtime": "stdlib"
       }
     ]
   },
